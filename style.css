@@ -1,0 +1,208 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    /* overflow-x: hidden; */
+    background-color:#F1F2F4;
+}
+.navbar{
+   background-color: white;
+    height: 67px;
+    width: 100vw;
+    min-width: 1275px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    position: fixed;
+    top: 0%;
+}
+.logo-box{
+    margin-left: 50px;
+}
+.search-icon{
+   background-color: #F0F5FF;
+   width: 625px;
+   border: none;
+   height: 40px;
+   text-align: center;
+   display: flex;
+   align-items: center;
+   gap: 10px;
+   padding-left: 15px;
+   border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+
+}
+input{
+    width: 600px;
+    border: none;
+    background-color: #F0F5FF;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+     height: 40px;
+     font-size: 16px;
+     
+}
+.img-tag{
+    display: flex;
+    gap: 8px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.kart-icon{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    padding-left: 50px;
+    i{
+        font-size: 20px;
+    }
+}
+.seller-icon{
+    display: flex;
+    gap: 8px;
+}
+#nav-sect{
+    height: 126px;
+    width: 100vw;
+    min-width: 1245px;
+    margin-top: 80px;
+   
+}
+.sect-box{
+    background-color:white;
+    margin: 0px 15px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    text-align: center;
+    
+    
+}
+.img-box{
+    h3{
+        font-size: 14px;
+        font-family: Arial, Helvetica, sans-serif;
+      
+    }
+
+}
+.img-box img{
+    height: 70px;
+
+}
+.img-chage-container{
+    margin-top: 20px;
+    
+}
+.container{
+   position: relative;
+    margin: 0px 15px;
+}
+.container img{
+    height: 265px;
+    width: 100%;
+    min-width: 747px;
+   
+}
+.container::after{
+    content: "";
+     background-image: url(https://rukminim1.flixcart.com/fk-p-flap/3240/540/image/dec711b87dd1564e.jpeg?q=60); 
+    background-size: cover;
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    height: 100%;
+    width: 100%;
+    min-width: 1237px;
+    animation: changeimg 8s step-end infinite;
+
+}
+@keyframes changeimg{
+    0%{
+       background-image: url(https://rukminim1.flixcart.com/fk-p-flap/3240/540/image/b4592f1a5be86c69.jpg?q=60);  
+    }
+    25%{
+       background-image: url(https://rukminim1.flixcart.com/fk-p-flap/3240/540/image/122911c45334a187.jpg?q=60);
+    }
+    50%{
+          background-image: url(https://rukminim1.flixcart.com/fk-p-flap/3240/540/image/63a40c87987d5d78.jpeg?q=60); 
+    }
+    75%{
+           background-image: url(https://rukminim1.flixcart.com/fk-p-flap/3240/540/image/8086fdde338d47ed.jpg?q=60); 
+    }
+    100%{
+        background-image: url(	https://rukminim1.flixcart.com/fk-p-flap/3240/540/image/f16ce51e6dd8a20c.jpg?q=60); 
+    }
+}
+ 
+@media screen and (max-width:1025px) {
+    body{
+        overflow: hidden;
+    }
+    .logo-box{
+    margin-left: 50px;
+}
+.navbar{
+    height: 150px;
+}
+#nav-sect{
+    
+    margin-top: 180px;
+    height: 500px;
+   
+}
+.sect-box{
+    border-radius: 50px;
+    margin: 0px 20px;
+   display: flex;
+   flex-wrap: wrap;
+    
+}
+.img-box img{
+    height: 120px;
+
+}
+.img-box{
+  padding: 10px 15px;
+  h3{
+    font-size: 30px;
+  }
+
+}
+.img-chage-container{
+    margin-top: 30px;
+    border-radius: 50px;
+    padding-right: 50px;
+}
+.container img{
+    height: 250px;
+   
+}
+input{
+    width: 100%;
+   
+     
+}
+.img-tag{
+    gap: 2px;
+  
+}
+.kart-icon{
+   
+    gap: 0px;
+    
+   
+}
+.seller-icon{
+  
+    gap: 2px;
+    margin-right: 100px;
+}
+
+
+}
